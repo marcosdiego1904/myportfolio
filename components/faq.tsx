@@ -24,7 +24,7 @@ const faqs = [
     answer: (
       <div className="space-y-4">
         <p>Package 2 includes 30 days of post-launch support for critical bugs and minor adjustments.</p>
-        <p>After that, we can work hourly ($75/hr) or continue with a monthly retainer if you have ongoing needs.</p>
+        <p>After that, we can work hourly or continue with a monthly retainer if you have ongoing needs.</p>
       </div>
     ),
   },

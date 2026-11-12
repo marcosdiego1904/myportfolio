@@ -10,7 +10,6 @@ export function Packages() {
   const packages = [
     {
       name: "Proof of Concept MVP",
-      price: "$1,500",
       timeline: "10-14 days",
       bestFor: "Validating your idea before full investment",
       included: [
@@ -24,7 +23,6 @@ export function Packages() {
     },
     {
       name: "V1 Launch-Ready Product",
-      price: "$3,500",
       timeline: "30 days",
       bestFor: "Going to market and charging customers from day 1",
       included: [
@@ -48,7 +46,6 @@ export function Packages() {
     },
     {
       name: "Monthly Retainer",
-      price: "$2,500/month",
       timeline: "40 hours included",
       bestFor: "Agencies with ongoing client projects",
       included: [
@@ -105,9 +102,8 @@ export function Packages() {
                 {/* Package name */}
                 <h3 className="text-2xl font-bold text-foreground mb-2">{pkg.name}</h3>
 
-                {/* Price & timeline */}
+                {/* Timeline */}
                 <div className="mb-4">
-                  <div className="text-3xl font-bold text-accent-primary mb-1">{pkg.price}</div>
                   <div className="text-text-secondary">{pkg.timeline}</div>
                 </div>
 
